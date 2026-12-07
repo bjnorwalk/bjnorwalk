@@ -1,21 +1,20 @@
 # Billy Norwalk
 
-Building interactive developer tools, quantitative systems, browser-based audio instruments, and visual computer science study apps.
+I build interactive software you can try in a browser. Three projects show how I work with sound, shared documents, and game logic.
 
----
+## Featured projects
 
-## Featured Projects
+**KOLA // TONE** · A sampler and synthesizer built with React, TypeScript, and Web Audio. Load **BOOM BAP 92**, mute the drum bank to hear the synth part, then export both parts as WAV files. [Play the sampler](https://kola-tone-sampler-synth.vercel.app) · [Source](https://github.com/bjnorwalk/kola-tone-sampler-synth)
 
-| Project | What It Does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **REGIME** (`meridian_markets`) | Quantitative market regime terminal (Discrete Markov, Gaussian & Student-*t* HMM, HSMM/BOCPD), portfolio accounting & risk analytics, and a grounded streaming AI copilot | Python, JavaScript, PostgreSQL, SQLite, Docker | [Live App](https://market-data-dashboard-production.up.railway.app/) · [Repo](https://github.com/bjnorwalk/meridian_markets) |
-| **KOLA // TONE** | 64-pad Koala-inspired web sampler, transient chopper, multi-engine Tone.js synthesizer, Bus Mixer, punch-in FX console, Strudel live-coding, and Web MIDI | TypeScript, React, Tone.js, Web Audio, Vite | [Live App](https://kola-tone-sampler-synth.vercel.app) · [Repo](https://github.com/bjnorwalk/kola-tone-sampler-synth) |
-| **SONOGRAPH // 01** | Zero-dependency Web Audio & WebGL2 GLSL studio visualizer with 10 real-time modes, Document PiP, VJ/OBS clean output, Web MIDI Learn, and 1080p clip capture | JavaScript, Web Audio, WebGL2, GLSL | [Live App](https://sonograph-audio-visualizer.vercel.app) |
-| **Slate** | Rich-text writing workspace that keeps inline formatting controls close to selected text, with versioned local autosave and recovery | TypeScript, Next.js, React, Tiptap / ProseMirror | [Live App](https://relay-blue-nine.vercel.app/) · [Repo](https://github.com/bjnorwalk/slate) |
-| **Dungeon Keys** | Procedural typing roguelike built from a single C11 + raylib codebase targeting native desktop and browser WebAssembly | C11, raylib, CMake, Emscripten / WASM | [Play in Browser](https://bjnorwalk.github.io/dungeon_keys/) · [Repo](https://github.com/bjnorwalk/dungeon_keys) |
-| **RiftGuide** | Matchup-aware League of Legends build planner with threat scoring, explainable item recommendations, and shareable URL state | TypeScript, React, Vite, Riot Data Dragon | [Live App](https://bjnorwalk.github.io/riftguide/) · [Repo](https://github.com/bjnorwalk/riftguide) |
+**Slate** · A local-first rich-text editor built with Tiptap and Yjs. Start a collaboration room, open its link in a second tab, and edit the same paragraph from both tabs. [Open the editor](https://relay-blue-nine.vercel.app/) · [Source](https://github.com/bjnorwalk/slate)
 
----
+**Dungeon Keys** · A typing roguelike written in C and compiled for desktop and WebAssembly. Click into the game, press Enter, and type an enemy’s word to defeat it. Both versions run the same combat code. [Play Dungeon Keys](https://bjnorwalk.github.io/dungeon_keys/) · [Source](https://github.com/bjnorwalk/dungeon_keys)
+
+## More to explore
+
+- **REGIME** models market regimes and portfolio risk in Python. Explore how daily returns move between Bear, Sideways, and Bull states. [Live terminal](https://market-data-dashboard-production.up.railway.app/) · [Source](https://github.com/bjnorwalk/meridian_markets)
+- **RiftGuide** scores item choices against an enemy team's threats and explains each recommendation. [Build planner](https://bjnorwalk.github.io/riftguide/) · [Source](https://github.com/bjnorwalk/riftguide)
+- **SONOGRAPH // 01** turns audio into real-time WebGL2 visuals with a clean output for streaming. [Open the visualizer](https://sonograph-audio-visualizer.vercel.app)
 
 ## Interactive CS Study Visualizers
 
